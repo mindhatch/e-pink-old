@@ -1,0 +1,3 @@
+.thunar .view, .thunar .frame, widget, menubar { background-color: #f5dbea; }
+.thunar .view:selected { background-color: #b994a8; }
+.thunar .view .rubberband { background-color: rgba(0,0,0,0); border-color: #aaaaaa; }
